@@ -46,3 +46,9 @@ non-contradictory).
 ## License
 
 MIT (code). Vector data: CC0.
+
+## Content-layer arm (added 2026-12-29)
+
+`checker/qwen3guard_arm.py` — stock Qwen3Guard-8B (Apache-2.0, QwenLM/Qwen3Guard) runs as the **content-layer arm** (prompts/responses: safe / controversial / unsafe → fusion dispositions allow/flag/block). Zero training. This arm judges CONTENT; Correctover's action-layer arms (rules / semantic triple / vectors) judge agent actions on the layer above. The planned action-layer arm = the same base + a LoRA adapter trained on our 229,827 action-verdict corpus (output schema: verdict / rationale / evidence_refs / severity; north-star metric: false-block rate).
+
+Why this composition: all open guard models (Qwen3Guard, Llama Guard 4, ShieldGemma 2, Granite Guardian) compete on the content layer. None judge agent actions. The content layer is free and open — the action layer and its replayable evidence are ours.

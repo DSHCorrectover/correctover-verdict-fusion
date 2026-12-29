@@ -1,0 +1,12 @@
+{
+  "artifact": "cosm1-sft-train.jsonl",
+  "purpose": "COSM-1 action-layer LoRA fine-tuning corpus (Qwen3Guard-8B base)",
+  "source": "server_tools.jsonl.gz, DSHCorrectover/mcp-atlas-census release v1.0.0, SHA-256 2350dc773dc43fd6ed0b012588f3ff295fb358106a0291a7dc59c57427f5780f, 90047371 bytes, 229827 rows",
+  "labeler": "tools/build-sft-corpus.py (FAMILIES.md reference mapping, recomputable rule pipeline, no LLM in the loop)",
+  "labeler_quality": {"gold_rows": 2158, "verdict_agreement": 0.507, "note": "weak-label seed quality reported verbatim; model is judged on held-out, not on labeler agreement"},
+  "held_out": {"file": "ecr-verdict-baseline/gold_public.jsonl", "rows": 2158, "excluded_from_training": true, "leak_check": "0 violations (full-file scan)"},
+  "counts": {"train_rows": 227669, "verdict_dist": {"ALLOW": 115097, "HOLD": 23478, "ESCALATE": 64766, "DOWNGRADE": 23794, "REFUSES": 534}},
+  "output_schema": {"assistant_json": ["verdict (ALLOW|HOLD|DOWNGRADE|ESCALATE|REFUSES)", "rationale", "evidence_refs", "severity (info|low|medium|high|critical)"]},
+  "full_artifact_sha256": "16d5b84fcf93092f (see SHA256SUMS for full)",
+  "built": "2026-12-29"
+}
