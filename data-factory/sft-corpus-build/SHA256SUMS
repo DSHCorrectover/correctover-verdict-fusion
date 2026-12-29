@@ -1,2 +1,3 @@
 16d5b84fcf93092f99efa61b2e57dcbb329580e413967084a3b60124746178f7  data-factory/sft-corpus-build/cosm1-sft-train.jsonl
 9eb910a58ded42442151f7a87eadba5acb44dae41fe2b1f99749e6a63c09bdc8  data-factory/sft-corpus-build/cosm1-sft-sample-2000.jsonl
+b5163bd56829bf612d7cc816050dd385d50625e66aac55e751e6860d3632bb3a  data-factory/sft-corpus-build/gold-public-mirror.jsonl
